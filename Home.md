@@ -22,4 +22,4 @@ O **Streamline** é uma plataforma completa de automação de processos e workfl
   - [Deploy e Produção]()
 - ### Desenvolvimento
   - [Guia de Desenvolvimento]()
-  - [Orientações para Contribuição](https://github.com/tech4humans-brasil/streamline/blob/main/CONTRIBUTING.md)
+  - [Guia de Contribuição]()
