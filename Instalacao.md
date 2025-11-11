@@ -1,4 +1,0 @@
-### Streamline Wiki
-
-## Instalação
-
