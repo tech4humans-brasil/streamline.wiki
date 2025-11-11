@@ -4,7 +4,7 @@
 
 O **Streamline** é uma plataforma completa de automação de processos e workflows, projetada para reduzir o TOIL (Trabalho Operacional Desnecessário) e melhorar a eficiência organizacional através de fluxos de trabalho automatizados e inteligentes.
 
-[Instalação]()
+[Instalação](https://github.com/tech4humans-brasil/streamline/wiki/Instalacao)
 
 ## Índice
 
