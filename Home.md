@@ -12,7 +12,7 @@ Se você não pode esperar para desenvolver, acesse o [Guia de Início Rápido](
 
 - ### Guias de Uso
   - [Criando seu Primeiro Workflow]()
-  - [Configurando Formulários]()
+  - [Usando Smart Values]()
   - [Integrações e APIs]()
   - [Gerenciamento de Usuários]()
 - ### Referência Técnica
