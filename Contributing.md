@@ -1,4 +1,4 @@
-# Streamline Wiki
+***Streamline Wiki***
 
 # 🤝 Guia de Contribuição
 
@@ -309,7 +309,6 @@ npm install exemplo
 ```
 
 > 💡 **Dica**: Adicione dicas úteis quando relevante
-```
 
 ## 🔍 Code Review
 
