@@ -46,7 +46,7 @@ Agora, é possível abrir o projeto:
 
 <br>
 
-Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Template de e-mail, Status e Agendamentos: 
+Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Template de E-mail, Status e Agendamentos: 
 
 <div align="center">
   <img width="1080" alt="print5-projeto-vazio" src="https://github.com/user-attachments/assets/8d8afb43-c4a8-476e-8ad8-c536365be92a" />
@@ -55,10 +55,19 @@ Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Te
 - **Fluxos**: Crie fluxos automatizados para envio de e-mails, integrações com times e processamento de tarefas recorrentes.
 - **Formulários**:  Os formulários são a base do sistema e são utilizados para capturar as informações necessárias ao longo do fluxo de processo. Eles permitem a definição de atividades e submissão de informações.
   - **Formulário de Criação de Ticket (Criação)**: Este formulário é utilizado para criar novos tickets no sistema, permitindo a definição de parâmetros iniciais como descrição e outras informações que forem necessárias. 
-
     > *Exemplo: Enviar um e-mail para o solicitante informando que a solicitação foi aprovada.*
 
   - **Formulário de Interação de Ticket (Interação)**: Usado durante o fluxo para a submissão de informações necessárias em várias etapas, como ações intermediárias, solicitação de novas informações ou entrega de documentos.
-
     > *Exemplo: Após a criação de um ticket, o fluxo pode ser alterado para um fluxo de aprovação específico para determinado tipo de solicitação.*
+
+- **Template de E-mail**: Utilizados para a criação de templates de comunicação via email. Possibilidade de adicionar imagens, textos e placeholder.
+  - **Smart Values**: O Smart Values é uma funcionalidade que permite adicionar placeholders que terão a substituição dinâmica de variáveis em textos, usando dados específicos de uma atividade. Saiba mais em [Smart Values]()
+
+    > *Exemplo: Olá, {{activity.#users.name}} -> Olá, Luis Ricardo*
+
+- **Status**: O Streamline permite acompanhar as tarefas por meio de status personalizáveis, garantindo visibilidade total do processo.
+
+- **Agendamentos**: Dispare ações automáticas com base em formulários, rotinas e webhooks, garantindo eficiência nos processos.
+
+## Criar um Fluxo
 
