@@ -73,7 +73,7 @@ Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Te
 
 Para começar a criar um fluxo, clique no botão com "+" na aba de **Fluxos**:
 <div align="center">
-  <img width="1080" alt="print6-criar-novo-fluxo" src="https://github.com/user-attachments/assets/b9df7e4e-e4ad-4637-a781-cf1bbbb6e2bb" />
+  <img width="800" alt="print6-criar-novo-fluxo" src="https://github.com/user-attachments/assets/b9df7e4e-e4ad-4637-a781-cf1bbbb6e2bb" />
 </div>
 
 <br>
@@ -84,4 +84,38 @@ Nomeie o fluxo como desejar e clique em "Salvar Alterações". Após isso, cliqu
   <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="250"/>
 </p>
 
+<br>
 
+Você será redirecionado para a tela de edição de fluxo, que tem 3 componentes principais:
+
+  - **1. Edição Interativa dos Blocos**: Onde os blocos são colocados e conectados entre si, para representar o fluxo.
+  - **2. Opções do fluxo**: Contém as ações de administração da versão do fluxo, sendo possível salvar, excluir, alternar entre modo de visualização e edição e publicar a versão.
+  - **3. Área de Seleção dos Blocos**: Mostra as opções de tipos de blocos a serem adicionados ao fluxo.
+
+<div align="center">
+  <img width="1080" alt="print9-tela-edicao-fluxo" src="https://github.com/user-attachments/assets/460d25e3-e679-4077-bd08-8920e10318d1" />
+</div>
+
+Porém, antes de criar o fluxo, é necessário criar um formulário. Ele será responsável por criar os tickets que usarão o fluxo.
+
+## Crie um Formulário
+
+Voltando à tela inicial do projeto, entre na aba **Formulários** e clique no botão com "+":
+
+<div align="center">
+  <img width="800" alt="print10-criar-novo-formulario" src="https://github.com/user-attachments/assets/fbcd5c52-7274-417f-8122-210d6521bac5" />
+<div>
+
+<br>
+
+Então, preencha os dados com os valores desejados:
+  - **Nome**: O nome do formulário
+  - **Ativo**: Se o formulário já estará ativo após a criação. É possível ativar depois
+  - **Tipo**: Determina o que o formulário faz, onde será aplicado. Para abertura de tickets usa-se mais os tipos **Criação** para criar tickets e **Interação**, para solicitar dados durante as atividades do fluxo.
+  - **Domínio**: Identificação do formulário. Deve ser um valor único.
+  - **Responsáveis**: Equipe responsável pelo formulário, o formulário ficará acessível na páginas de ticket dessa equipe.
+  - **Status Inicial**: Qual o status inicial após criar um ticket. Status customizados podem ser criados na aba **Status** do projeto, mas para fluxos simples normalmente usa-se o "Em andamento".
+  - **Fluxo**: O fluxo que usará os dados do formulário. Neste caso, "Meu Primeiro Fluxo".
+  - **Quem pode ver**: As equipes que têm acesso ao formulário e consequentemente, ao uso do fluxo.
+  - **SLA (opcional)**: Tempo em dias para resolução do ticket.
+  - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário.
