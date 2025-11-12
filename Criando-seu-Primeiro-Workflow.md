@@ -12,3 +12,53 @@ Para aprender a instalar o projeto localmente, siga o [Guia de Início Rápido](
 
 Para colocar sua versão do Streamline em Produção, leia sobre [Deploy e Produção]()
 
+## Crie um Projeto
+
+Todos os processos dentro do Streamline são criados dentro de projetos. Para acessá-los, você precisa clicar no ícone de pasta na página inicial:
+
+<div align="center">
+  <img width="1080" alt="print1-entrar-projetos" src="https://github.com/user-attachments/assets/0abc7e4f-d6f5-4f8f-93f7-f24dd95d649a" />
+</div>
+
+<br>
+
+Ao clicar, você será redirecionado para a tela de projetos. Para criar seu projeto, clique em criar projeto:
+
+<div align="center">
+  <img width="1080" alt="print2-criar-projeto" src="https://github.com/user-attachments/assets/e19db1da-0df2-4373-ae88-93d7e66f5519" />
+</div>
+
+<br>
+
+Insira o nome e descrição do projeto e salve as alterações:
+
+<div align="center">
+  <img width="1080" alt="print3-nomear-projeto" src="https://github.com/user-attachments/assets/1030c2bf-93ba-48e9-8d01-bfd2a9fe3b3e" />
+</div>
+
+<br>
+
+Agora, é possível abrir o projeto:
+
+<div align="center">
+  <img width="1080" alt="print4-selecionar-projeto" src="https://github.com/user-attachments/assets/251c3baf-971b-4019-aa38-36afe58f7071" />
+</div>
+
+<br>
+
+Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Template de e-mail, Status e Agendamentos: 
+
+<div align="center">
+  <img width="1080" alt="print5-projeto-vazio" src="https://github.com/user-attachments/assets/8d8afb43-c4a8-476e-8ad8-c536365be92a" />
+</div>
+
+- **Fluxos**: Crie fluxos automatizados para envio de e-mails, integrações com times e processamento de tarefas recorrentes.
+- **Formulários**:  Os formulários são a base do sistema e são utilizados para capturar as informações necessárias ao longo do fluxo de processo. Eles permitem a definição de atividades e submissão de informações.
+  - **Formulário de Criação de Ticket (Criação)**: Este formulário é utilizado para criar novos tickets no sistema, permitindo a definição de parâmetros iniciais como descrição e outras informações que forem necessárias. 
+
+    > *Exemplo: Enviar um e-mail para o solicitante informando que a solicitação foi aprovada.*
+
+  - **Formulário de Interação de Ticket (Interação)**: Usado durante o fluxo para a submissão de informações necessárias em várias etapas, como ações intermediárias, solicitação de novas informações ou entrega de documentos.
+
+    > *Exemplo: Após a criação de um ticket, o fluxo pode ser alterado para um fluxo de aprovação específico para determinado tipo de solicitação.*
+
