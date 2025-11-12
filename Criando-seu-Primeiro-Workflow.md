@@ -110,12 +110,12 @@ Voltando à tela inicial do projeto, entre na aba **Formulários** e clique no b
 
 Então, preencha os dados com os valores desejados:
   - **Nome**: O nome do formulário
-  - **Ativo**: Se o formulário já estará ativo após a criação. É possível ativar depois
-  - **Tipo**: Determina o que o formulário faz, onde será aplicado. Para abertura de tickets usa-se mais os tipos **Criação** para criar tickets e **Interação**, para solicitar dados durante as atividades do fluxo.
-  - **Domínio**: Identificação do formulário. Deve ser um valor único.
-  - **Responsáveis**: Equipe responsável pelo formulário, o formulário ficará acessível na páginas de ticket dessa equipe.
-  - **Status Inicial**: Qual o status inicial após criar um ticket. Status customizados podem ser criados na aba **Status** do projeto, mas para fluxos simples normalmente usa-se o "Em andamento".
-  - **Fluxo**: O fluxo que usará os dados do formulário. Neste caso, "Meu Primeiro Fluxo".
-  - **Quem pode ver**: As equipes que têm acesso ao formulário e consequentemente, ao uso do fluxo.
-  - **SLA (opcional)**: Tempo em dias para resolução do ticket.
-  - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário.
+  - **Ativo**: Se o formulário já estará ativo após a criação. É possível ativar depois;
+  - **Tipo**: Determina o que o formulário faz, onde será aplicado. Para abertura de tickets usa-se mais os tipos **Criação** para criar tickets e **Interação**, para solicitar dados durante as atividades do fluxo;
+  - **Domínio**: Identificação do formulário. Deve ser um valor único;
+  - **Responsáveis**: Equipe responsável pelo formulário, o formulário ficará acessível na páginas de ticket dessa equipe;
+  - **Status Inicial**: Qual o status inicial após criar um ticket. Status customizados podem ser criados na aba **Status** do projeto, mas para fluxos simples normalmente usa-se o "Em andamento";
+  - **Fluxo**: O fluxo que usará os dados do formulário. Neste caso, "Meu Primeiro Fluxo";
+  - **Quem pode ver**: As equipes que têm acesso ao formulário e consequentemente, ao uso do fluxo;
+  - **SLA (opcional)**: Tempo em dias para resolução do ticket;
+  - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário;
