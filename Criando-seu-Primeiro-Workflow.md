@@ -80,8 +80,8 @@ Para começar a criar um fluxo, clique no botão com "+" na aba de **Fluxos**:
 
 Nomeie o fluxo como desejar e clique em "Salvar Alterações". Após isso, clique em "Criar fluxo" para fazer a primeira versão:
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/dc8ff4c2-b4ac-4912-9a71-f14fc34f9122" alt="print7-criacao-do-fluxo" height="300"/>
-  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="300"/>
+  <img src="https://github.com/user-attachments/assets/dc8ff4c2-b4ac-4912-9a71-f14fc34f9122" alt="print7-criacao-do-fluxo" height="250"/>
+  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="250"/>
 </p>
 
 
