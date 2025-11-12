@@ -104,7 +104,7 @@ Voltando à tela inicial do projeto, entre na aba **Formulários** e clique no b
 
 <div align="center">
   <img width="800" alt="print10-criar-novo-formulario" src="https://github.com/user-attachments/assets/fbcd5c52-7274-417f-8122-210d6521bac5" />
-<div>
+</div>
 
 <br>
 
