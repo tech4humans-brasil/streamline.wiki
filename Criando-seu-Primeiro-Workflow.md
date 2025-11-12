@@ -69,5 +69,19 @@ Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Te
 
 - **Agendamentos**: Dispare ações automáticas com base em formulários, rotinas e webhooks, garantindo eficiência nos processos.
 
-## Criar um Fluxo
+## Crie um Fluxo
+
+Para começar a criar um fluxo, clique no botão com "+" na aba de **Fluxos**:
+<div align="center">
+  <img width="1080" alt="print6-criar-novo-fluxo" src="https://github.com/user-attachments/assets/b9df7e4e-e4ad-4637-a781-cf1bbbb6e2bb" />
+</div>
+
+<br>
+
+Nomeie o fluxo como desejar e clique em "Salvar Alterações". Após isso, clique em "Criar fluxo" para fazer a primeira versão:
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dc8ff4c2-b4ac-4912-9a71-f14fc34f9122" alt="print7-criacao-do-fluxo" height="300"/>
+  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="300"/>
+</p>
+
 
