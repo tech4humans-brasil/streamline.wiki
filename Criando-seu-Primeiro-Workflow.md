@@ -109,6 +109,7 @@ Voltando à tela inicial do projeto, entre na aba **Formulários** e clique no b
 <br>
 
 Então, preencha os dados com os valores desejados:
+
   - **Nome**: O nome do formulário
   - **Ativo**: Se o formulário já estará ativo após a criação. É possível ativar depois;
   - **Tipo**: Determina o que o formulário faz, onde será aplicado. Para abertura de tickets usa-se mais os tipos **Criação** para criar tickets e **Interação**, para solicitar dados durante as atividades do fluxo;
@@ -121,5 +122,43 @@ Então, preencha os dados com os valores desejados:
   - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário;
 
 <div align="center">
-<img width="937" alt="print11-tela-criacao-formulario" src="https://github.com/user-attachments/assets/323af3a8-8ec1-4fb4-8f75-fa5be758046c" />
+<img width="600" alt="print11-tela-criacao-formulario" src="https://github.com/user-attachments/assets/323af3a8-8ec1-4fb4-8f75-fa5be758046c" />
 </div>
+
+<br>
+
+Após preencher, clique em "Salvar Alterações". Um botão de "Criar rascunho" vai aparecer, clique nele para acessar a tela de rascunho:
+
+<div align="center">
+<img width="800" alt="print12-criar-rascunho-formulario" src="https://github.com/user-attachments/assets/be205171-8afe-4c4b-a0e5-d3c1a25c5d45" />
+</div>
+
+<br>
+
+Nesta tela é possível criar o corpo do formulário, escolhendo cada campo de preenchimento e seu comportamento. Para esse exemplo, criaremos um formulário de solicitação de férias.
+
+<div align="center">
+<img width="1080" alt="image" src="https://github.com/user-attachments/assets/a5bbc153-747b-4d48-b775-452418d2aec4" />
+</div>
+
+<br>
+
+O rascunho de formulário é criado com o campo padrão de descrição. Para cada campo, é necessário preencher a identificação do campo, o rótulo (ou label) e se desejável, um placeholder para o valor e uma descrição, para orientar o usuário.
+
+### Tipos de Campos de Formulário
+
+Para criar um novo campo, clique no botão de "+", acima ou abaixo dos campos atuais. No canto superior direito há botões para copiar o campo, alterar a posição do campo no formulário e apagar. Num campo que não é o de descrição padrão também é possível escolher o tipo do dado de entrada, podendo ser:
+  - **Texto**: Texto curto
+  - **Número**: Valor numérico
+  - **Email**: Texto no formato de email
+  - **Senha**: 
+  - **Textarea**: Texto longo
+  - **Checkbox**: Lista de opções com seleção múltipla
+  - **Radio**: Lista de opções com seleção única
+  - **Combobox**:
+  - **Multi Combobox**:
+  - **Data**:
+  - **Arquivo**:
+  - **Requisição Web**:
+  - **Hora**:
+  - **Seção**:
