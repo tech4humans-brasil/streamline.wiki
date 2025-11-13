@@ -122,7 +122,7 @@ Então, preencha os dados com os valores desejados:
   - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário;
 
 <div align="center">
-<img width="600" alt="print11-tela-criacao-formulario" src="https://github.com/user-attachments/assets/323af3a8-8ec1-4fb4-8f75-fa5be758046c" />
+  <img width="600" alt="print11-tela-criacao-formulario" src="https://github.com/user-attachments/assets/323af3a8-8ec1-4fb4-8f75-fa5be758046c" />
 </div>
 
 <br>
@@ -130,7 +130,7 @@ Então, preencha os dados com os valores desejados:
 Após preencher, clique em "Salvar Alterações". Um botão de "Criar rascunho" vai aparecer, clique nele para acessar a tela de rascunho:
 
 <div align="center">
-<img width="800" alt="print12-criar-rascunho-formulario" src="https://github.com/user-attachments/assets/be205171-8afe-4c4b-a0e5-d3c1a25c5d45" />
+  <img width="800" alt="print12-criar-rascunho-formulario" src="https://github.com/user-attachments/assets/be205171-8afe-4c4b-a0e5-d3c1a25c5d45" />
 </div>
 
 <br>
@@ -148,17 +148,21 @@ O rascunho de formulário é criado com o campo padrão de descrição. Para cad
 ### Tipos de Campos de Formulário
 
 Para criar um novo campo, clique no botão de "+", acima ou abaixo dos campos atuais. No canto superior direito há botões para copiar o campo, alterar a posição do campo no formulário e apagar. Num campo que não é o de descrição padrão também é possível escolher o tipo do dado de entrada, podendo ser:
-  - **Texto**: Texto curto
-  - **Número**: Valor numérico
+
+  - **Texto**: Texto curto, com opção de validação usando RegEx
+  - **Número**: Valor numérico, com opções de valor mínimo e máximo
   - **Email**: Texto no formato de email
   - **Senha**: 
   - **Textarea**: Texto longo
   - **Checkbox**: Lista de opções com seleção múltipla
   - **Radio**: Lista de opções com seleção única
-  - **Combobox**:
-  - **Multi Combobox**:
-  - **Data**:
-  - **Arquivo**:
+  - **Combobox**: Escolha de um item de uma lista predefinida
+  - **Multi Combobox**: Escolha de um ou mais itens de uma lista predefinida
+  - **Data**: Seleção de data
+  - **Arquivo**: Envio de um arquivo
   - **Requisição Web**:
-  - **Hora**:
-  - **Seção**:
+  - **Hora**: Envio de um horário
+  - **Seção**: 
+
+<div align="center">
+  <img width="1080" alt="print13-campos-formulario" src="https://github.com/user-attachments/assets/0b393014-5a92-453e-9ade-568bb09ea786" />
