@@ -217,9 +217,7 @@ Se estiver tudo ok, clique em "Salvar nova versão" e depois "Publicar".
 Voltando para tela do formulário a listagem deve exibir um rascunho publicado na listagem:
 
 <div align="center">
-  
-<img width="600" alt="print15-lista-rascunhos" src="https://github.com/user-attachments/assets/022ecce2-6695-4c7c-92b5-e66e2fe6c3e4" />
-
+  <img width="600" alt="print15-lista-rascunhos" src="https://github.com/user-attachments/assets/022ecce2-6695-4c7c-92b5-e66e2fe6c3e4" />
 </div>
 
 <br>
@@ -234,4 +232,17 @@ Para que o RH possa aprovar ou recusar a solicitação de férias, é necessári
  - **Domínio**: aprovacao-rh-demo
  - **Descrição**: Aprovação de férias do colaborador
 
-Salve a interação
+Salve as Alterações:
+
+<div align="center">
+  <img width="1080" alt="image" src="https://github.com/user-attachments/assets/f79538ff-7e2b-4d48-856e-6c8c73474f18" />
+</div>
+
+Em seguida, crie um rascunho e adicione o campo com as seguintes propriedades:
+  - *Identificação*: aprovado
+  - *Label*: Aprovar Férias?
+  - *Descrição*: Opcional
+  - *Tipo*: Radio
+  - *Opções*:
+    - Sim: *Label*: Sim, *Valor*: aprovado
+    - Não: *label*: Não, *Valor*: reprovado
