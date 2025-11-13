@@ -272,3 +272,52 @@ Agora, usando os dados dos formulários, podemos montar o fluxo.
 
 ## Montando o fluxo
 
+Para montar o fluxo, volte para a página do fluxo criado anteriormente e clique em "Criar fluxo":
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="250"/>
+
+</div>
+
+<br>
+
+Na tela de edição do fluxo, é possível observar o bloco de "**Início**". Ele é um bloco padrão que não pode ser retirado do processo, pois ele representa a criação do ticket. Após o início (envio do formulário preenchido pelo colaborador), é necessário que o departamento de RH interaja. Para isso, devemos clicar e arrastar o bloco de "**Interação**" para o fluxo:
+
+<div align="center">
+  <img width="800" alt="print18-selecionar-interacao" src="https://github.com/user-attachments/assets/35ec2fb9-1513-4832-aad5-c5491a43a225" />
+</div>
+
+<br>
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/ee9c94f3-4db4-40ef-9172-4859e48a996c" />
+</div>
+
+<br>
+
+Observe que no canto superior direito do bloco de Interação há um ícone de exclamação vermelho. Ele indica que o bloco tem um problema de configuração. Esses problemas serão resolvidos a seguir.
+
+Clique no círculo ao lado do bloco de **Início** e conecte-o ao círculo ao lado esquerdo do bloco de **Interação**:
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c8a1e0ca-e489-4b3a-8687-5d482a878eb8" />
+</div>
+
+<br>
+
+A maioria dos blocos têm a entrada de dados do lado esquerdo e a saída do lado direito. Nos casos específicos existe uma orientação do que cada círculo significa.
+
+Agora, clique no bloco. O botão vermelho apaga o bloco e o outro permite configurá-lo. É o que precisamos no momento, então clique nele:
+<div align="center">
+  <img width="800" alt="print19-botoes-bloco" src="https://github.com/user-attachments/assets/7df93afb-2c90-4066-aabf-c92eb5d8b3d3" />
+</div>
+
+<br>
+
+Na aba de configuração, vamos inserir valores de configuração:
+
+<div align="center">
+<img width="500"alt="image" src="https://github.com/user-attachments/assets/03506c00-261c-4874-8a98-a6ae29cf9e16" />
+</div>
+
+<br>
