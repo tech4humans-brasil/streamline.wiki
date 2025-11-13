@@ -170,7 +170,7 @@ Os tipos de campo definiem qual será a entrada e podem ser:
   - **Multi Combobox**: Escolha de um ou mais itens de uma lista predefinida
   - **Data**: Seleção de data
   - **Arquivo**: Envio de um arquivo
-  - **Requisição Web**:
+  - **Requisição Web**: Preenchido por respostas de requisições Web, como Webhooks ou callbacks.
   - **Hora**: Envio de um horário
   - **Seção**: 
 
@@ -309,15 +309,26 @@ A maioria dos blocos têm a entrada de dados do lado esquerdo e a saída do lado
 
 Agora, clique no bloco. O botão vermelho apaga o bloco e o outro permite configurá-lo. É o que precisamos no momento, então clique nele:
 <div align="center">
-  <img width="800" alt="print19-botoes-bloco" src="https://github.com/user-attachments/assets/7df93afb-2c90-4066-aabf-c92eb5d8b3d3" />
+  <img width="300" alt="print19-botoes-bloco" src="https://github.com/user-attachments/assets/7df93afb-2c90-4066-aabf-c92eb5d8b3d3" />
 </div>
 
 <br>
 
 Na aba de configuração, vamos inserir valores de configuração:
 
+  - *Nome*: Aprovação do RH
+  - *Formulário*: O formulário de interação crido, "**Aprovação do RH**"
+  - *Unidade de tempo*: Dias
+  - *Destinatário*: Quem recebe a resposta, usado no próximo bloco. No nosso caso, **Solicitante**.
+  - *Esperar por*: Nos casos de mais de um usuário destinados a responder o formulário de interação, é possível exigir que todos respondam, pelo menos 1 ou um número customizado de respostas antes que o fluxo siga para o próximo bloco.
+
 <div align="center">
-<img width="500"alt="image" src="https://github.com/user-attachments/assets/03506c00-261c-4874-8a98-a6ae29cf9e16" />
+<img width="350"alt="image" src="https://github.com/user-attachments/assets/03506c00-261c-4874-8a98-a6ae29cf9e16" />
 </div>
 
 <br>
+
+O botão "**Adicionar Condição**" permite adicionar condições com base em campos do formulário, mas não será usado neste exemplo.
+
+Clique em "**Salvar**". Você pode observar que, se seguiu os passos corretamente, o ícone de exclamação no bloco sumiu, pois está configurado corretamente.
+
