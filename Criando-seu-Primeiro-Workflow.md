@@ -194,3 +194,44 @@ Para ver um preview, clique no ícone de olho no canto superior direito da tela:
   <img width="535" alt="image" src="https://github.com/user-attachments/assets/d50383aa-ab42-4038-9ef8-ae53a418e27b" />
 </div>
 
+<br>
+
+O preview deve ficar assim:
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/7a5ac216-bfde-46c7-bbb5-865f4ca01f3b" />
+</div>
+
+<br>
+
+Para voltar a editar, clique no ícone de lápis.
+
+<div align="center">
+  <img width="498" alt="image" src="https://github.com/user-attachments/assets/f85fadf9-51a7-4c43-a931-71669dea3220" />
+</div>
+
+<br>
+
+Se estiver tudo ok, clique em "Salvar nova versão" e depois "Publicar".
+
+Voltando para tela do formulário a listagem deve exibir um rascunho publicado na listagem:
+
+<div align="center">
+  
+<img width="600" alt="print15-lista-rascunhos" src="https://github.com/user-attachments/assets/022ecce2-6695-4c7c-92b5-e66e2fe6c3e4" />
+
+</div>
+
+<br>
+
+### Crie um formulário de interação
+
+Para que o RH possa aprovar ou recusar a solicitação de férias, é necessário que ocorra uma interação do departamento com o fluxo. Para isso, criaremos um formulário de **Interação**, com:
+
+ - **Nome**: Aprovação do RH
+ - **Ativo**: Check
+ - **Tipo**: Interação
+ - **Domínio**: aprovacao-rh-demo
+ - **Descrição**: Aprovação de férias do colaborador
+
+Salve a interação
