@@ -338,3 +338,9 @@ Salve e publique o fluxo, assim como fizemos com os formulários. Com o fluxo pu
 
 Para acessar a abertura de tickets, vá para o dashboard:
 
+<div align="center">
+
+<img width="300" alt="print21-voltar-para-dashboard" src="https://github.com/user-attachments/assets/b5a4e1d9-69ac-4f87-af18-423261a5dd7d" />
+</div>
+
+<br>
