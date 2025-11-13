@@ -22,13 +22,30 @@ cp local.example.setting.json local.settings.json
 **Variáveis de Ambiente Necessárias:**
 ```json
 {
+  "IsEncrypted": false,
   "Values": {
     "FUNCTIONS_WORKER_RUNTIME": "node",
-    "MONGO_URI": "sua-string-conexao-mongodb",
-    "JWT_SECRET": "seu-jwt-secret-super-seguro",
-    "FRONTEND_URL": "http://localhost:5173",
-    "SENDGRID_API_KEY": "sua-chave-sendgrid",
-    "NODE_ENV": "development"
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "AzureWebJobsStorage": "sua-connection-string-azure-storage-para-webjobs",
+    "AZURE_STORAGE_CONNECTION_STRING": "sua-connection-string-azure-storage-para-aplicacao",
+    "AZURE_SERVICE_BUS_CONNECTION_STRING": "sua-connection-string-azure-service-bus",
+    "JWT_SECRET": "seu-jwt-secret-de-autenticacao",
+    "JWT_RESET_PASSWORD_SECRET": "seu-jwt-secret-de-reset-de-senha",
+    "MONGO_ADMIN_DB": "nome-do-banco-de-dados-admin-ou-global",
+    "FRONTEND_URL": "url-do-seu-frontend",
+    "MONGO_URIa": "uri-mongodb-local",
+    "MONGO_URI": "uri-mongodb-cosmosdb-desenvolvimento",
+    "MONGO_URIb": "uri-mongodb-cosmosdb-producao",
+    "MONGO_PARAMSa": "parametros-mongodb-local",
+    "MONGO_PARAMS": "parametros-mongodb-cosmosdb-nuvem",
+    "EMAIL_ACCOUNT": "seu-email-de-remetente",
+    "SENDGRID_API_KEY": "sua-sendgrid-api-key",
+    "LOGGIN": "true-ou-false",
+    "DISCORD_WEBHOOK_URL": "seu-discord-webhook-url",
+    "NODE_ENV": "development-ou-production"
+  },
+  "Host": {
+    "CORS": "*"
   }
 }
 ```
