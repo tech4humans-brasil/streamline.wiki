@@ -12,6 +12,10 @@ Para aprender a instalar o projeto localmente, siga o [Guia de Início Rápido](
 
 Para colocar sua versão do Streamline em Produção, leia sobre [Deploy e Produção]()
 
+Neste tutorial você irá aprender a fazer um fluxo simples de requisição de férias, em que um funcionário vai abrir um ticket de solicitação e o RH vai responder aprovando ou recusando a requisição.
+
+Para iniciar, é necessário criar um projeto para receber o fluxo.
+
 ## Crie um Projeto
 
 Todos os processos dentro do Streamline são criados dentro de projetos. Para acessá-los, você precisa clicar no ícone de pasta na página inicial:
@@ -138,21 +142,27 @@ Após preencher, clique em "Salvar Alterações". Um botão de "Criar rascunho" 
 Nesta tela é possível criar o corpo do formulário, escolhendo cada campo de preenchimento e seu comportamento. Para esse exemplo, criaremos um formulário de solicitação de férias.
 
 <div align="center">
-<img width="1080" alt="image" src="https://github.com/user-attachments/assets/a5bbc153-747b-4d48-b775-452418d2aec4" />
+  <img width="1080" alt="image" src="https://github.com/user-attachments/assets/a5bbc153-747b-4d48-b775-452418d2aec4" />
 </div>
 
 <br>
 
-O rascunho de formulário é criado com o campo padrão de descrição. Para cada campo, é necessário preencher a identificação do campo, o rótulo (ou label) e se desejável, um placeholder para o valor e uma descrição, para orientar o usuário.
+O rascunho de formulário é criado com o campo padrão de descrição, em que o usuário explica sua necessidade. 
+
+Para criar um novo campo, clique no botão de "+", acima ou abaixo dos campos atuais.
+
+No canto superior direito há botões para duplicar o campo, alterar sua posição no formulário e apagá-lo. No canto superior esquerdo é possível ativar ou desativar a obrigatoriedade de preenchimento. No centro é possível ativar ou desativar a visibilidade para o usuário (certos campos são preenchidos automaticamente e podem ficar transparentes na visão do usuário).
+
+Para cada campo, é necessário preencher a identificação do campo, o rótulo (ou label) e se desejável, um placeholder para o valor, uma descrição, para orientar o usuário e o tipo de dado de entrada.
 
 ### Tipos de Campos de Formulário
 
-Para criar um novo campo, clique no botão de "+", acima ou abaixo dos campos atuais. No canto superior direito há botões para copiar o campo, alterar a posição do campo no formulário e apagar. Num campo que não é o de descrição padrão também é possível escolher o tipo do dado de entrada, podendo ser:
+Os tipos de campo definiem qual será a entrada e podem ser:
 
   - **Texto**: Texto curto, com opção de validação usando RegEx
   - **Número**: Valor numérico, com opções de valor mínimo e máximo
   - **Email**: Texto no formato de email
-  - **Senha**: 
+  - **Senha**: Entrada de senha, com círculos no lugar dos caracteres, para segurança
   - **Textarea**: Texto longo
   - **Checkbox**: Lista de opções com seleção múltipla
   - **Radio**: Lista de opções com seleção única
@@ -165,4 +175,22 @@ Para criar um novo campo, clique no botão de "+", acima ou abaixo dos campos at
   - **Seção**: 
 
 <div align="center">
-  <img width="1080" alt="print13-campos-formulario" src="https://github.com/user-attachments/assets/0b393014-5a92-453e-9ade-568bb09ea786" />
+  <img width="800" alt="print13-campos-formulario" src="https://github.com/user-attachments/assets/0b393014-5a92-453e-9ade-568bb09ea786" />
+</div>
+
+<br>
+
+Para este formulário, serão necessários dois campos de data, para o início e o fim das férias:
+<p align="center">
+  <img alt="image" src="https://github.com/user-attachments/assets/4318f681-1a15-4b60-82e4-e92acebe600e" height="300"/>
+  <img alt="image" src="https://github.com/user-attachments/assets/45a1571f-e20f-49f1-b4b5-d1573e23f4b2" height="300"/>
+</p>
+
+<br>
+
+Para ver um preview, clique no ícone de olho no canto superior direito da tela:
+
+<div align="center">
+  <img width="535" alt="image" src="https://github.com/user-attachments/assets/d50383aa-ab42-4038-9ef8-ae53a418e27b" />
+</div>
+
