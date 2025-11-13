@@ -119,3 +119,7 @@ Então, preencha os dados com os valores desejados:
   - **Quem pode ver**: As equipes que têm acesso ao formulário e consequentemente, ao uso do fluxo;
   - **SLA (opcional)**: Tempo em dias para resolução do ticket;
   - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário;
+
+<div align="center">
+<img width="937" alt="print11-tela-criacao-formulario" src="https://github.com/user-attachments/assets/323af3a8-8ec1-4fb4-8f75-fa5be758046c" />
+</div>
