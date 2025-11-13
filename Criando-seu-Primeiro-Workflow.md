@@ -235,14 +235,40 @@ Para que o RH possa aprovar ou recusar a solicitação de férias, é necessári
 Salve as Alterações:
 
 <div align="center">
-  <img width="1080" alt="image" src="https://github.com/user-attachments/assets/f79538ff-7e2b-4d48-856e-6c8c73474f18" />
+  <img width="1080" alt="image" src="https://github.com/user-attachments/assets/54fad0e8-13f3-43e6-a422-53b969b23913" />
 </div>
 
 Em seguida, crie um rascunho e adicione o campo com as seguintes propriedades:
   - *Identificação*: aprovado
   - *Label*: Aprovar Férias?
-  - *Descrição*: Opcional
+  - *Descrição*: Vazia (é opcional e aqui não há necessidade)
   - *Tipo*: Radio
   - *Opções*:
     - Sim: *Label*: Sim, *Valor*: aprovado
     - Não: *label*: Não, *Valor*: reprovado
+
+<div align="center">
+  <img width="1080" alt="image" src="https://github.com/user-attachments/assets/5689d6b9-09ee-4812-b5c5-f68e5f8b3afa" />
+</div>
+
+<br>
+
+O preview deve ficar assim:
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/f9754237-39f9-453f-b2b5-73ffbe3cf07c" />
+</div>
+
+<br>
+
+Clique em "Salvar Alterações" e Publicar. Depois disso, as abas da página do projeto devem estar assim:
+
+<p align="center">
+  <img height="150" alt="print16-aba-fluxos" src="https://github.com/user-attachments/assets/a94b366e-45d4-40cd-9258-091533b4cec9" />
+  <img height="150" alt="image" src="https://github.com/user-attachments/assets/2d8c14be-9578-4006-a613-f0953f766da7" />
+</p>
+
+Agora, usando os dados dos formulários, podemos montar o fluxo.
+
+## Montando o fluxo
+
