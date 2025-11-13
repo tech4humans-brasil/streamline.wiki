@@ -332,3 +332,9 @@ O botão "**Adicionar Condição**" permite adicionar condições com base em ca
 
 Clique em "**Salvar**". Você pode observar que, se seguiu os passos corretamente, o ícone de exclamação no bloco sumiu, pois está configurado corretamente.
 
+Salve e publique o fluxo, assim como fizemos com os formulários. Com o fluxo publicado, já é possível testar a primeira versão do fluxo.
+
+## Testando o primeiro fluxo
+
+Para acessar a abertura de tickets, vá para o dashboard:
+
