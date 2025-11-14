@@ -4,12 +4,13 @@
 
 ## 🎯 Nó Inicial (Start)
 
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/9068adbb-6cee-46d3-abe9-2cf9bc4eefab" />
+
+<br>
+
 **O que faz**: Marca o início do workflow. Sempre presente e não pode ser removido.
 
 **Quando usar**: Automaticamente criado em todos os workflows.
-
-**Como configurar**:
-- **Nome**: Dê um nome descritivo ao seu workflow
 
 **Exemplo**:
 ```
@@ -21,6 +22,10 @@ Nome: "Fluxo de Aprovação de Compras"
 ---
 
 ## 📝 Alterar status
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/2ec2ec95-800c-4513-90a5-abcbe1db310a" />
+
+<br>
 
 **O que faz**: Muda o status do ticket e notifica os usuários por email.
 
@@ -53,6 +58,10 @@ Cenário: Após aprovação, mudar status
 ---
 
 ## 📧 Enviar e-mail
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/905ff6d3-fcd6-45c4-99c0-3c69ecdea5a4" />
+
+<br>
 
 **O que faz**: Envia emails personalizados para uma ou mais pessoas usando templates.
 
@@ -95,6 +104,10 @@ Cenário: Notificar aprovação ao solicitante
 ---
 
 ## 📋 Interação
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/f724c6af-0276-4fed-8ce2-d6b223544462" />
+
+<br>
 
 **O que faz**: Solicita que usuários específicos preencham um formulário. O workflow pausa até receber as respostas necessárias.
 
@@ -145,6 +158,10 @@ Cenário: Parecer de 3 diretores, mínimo 2 respostas
 ---
 
 ## 🔀 Condicional
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/7e1ec287-952d-453b-aa70-fd0322e4a2d4" />
+
+<br>
 
 **O que faz**: Avalia condições e decide qual caminho seguir (como um "Se/Então/Senão").
 
@@ -218,6 +235,10 @@ Cenário: Documento anexado?
 ---
 
 ## 🌐 Requisição Web
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/451360be-0f14-4050-ba95-85fe3e614207" />
+
+<br>
 
 **O que faz**: Envia requisições HTTP para APIs externas e pode trazer dados de volta para o ticket.
 
@@ -434,6 +455,10 @@ axios.post()
 
 ## 🔄 Trocar fluxo
 
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/e5521a7d-0d07-4bda-b0b7-8ecb98694b0a" />
+
+<br>
+
 **O que faz**: Finaliza o workflow atual e inicia outro workflow diferente no mesmo ticket.
 
 **Quando usar**:
@@ -477,6 +502,10 @@ Cenário: Compra normal → Compra urgente
 ---
 
 ## ➕ Criar Novo ticket
+
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/4b1e7c0b-e2ac-412f-94b7-8552974db50e" />
+
+<br>
 
 **O que faz**: Cria automaticamente um novo ticket relacionado, preenchendo campos com dados do ticket atual.
 
@@ -547,6 +576,10 @@ Resultado: 3 tickets criados, todos vinculados ao original
 ---
 
 ## ✍️ Assinatura Clicksign
+
+<img width="400" height="176" alt="image" src="https://github.com/user-attachments/assets/1f3697b9-1fa4-4c8c-9961-ec72804642a6" />
+
+<br>
 
 **O que faz**: Envia documentos para assinatura digital através da plataforma Clicksign.
 
