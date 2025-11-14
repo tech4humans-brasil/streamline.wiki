@@ -86,4 +86,57 @@ Não se esqueça de salvar cada bloco.
   <img height="400" alt="image" src="https://github.com/user-attachments/assets/25d98513-8eb5-4fa7-b715-483779cfdcc9" />
 </p>
 
+Para configurar a ativação de cada status , é possível adicionar condições ao bloco de interação. Para isso, clique no botão de configuração do bloco de interação e em seguida, em **Adicionar Condição**:
 
+<div align="center">
+  <img height="400" alt="print29-adicionar-condicao" src="https://github.com/user-attachments/assets/51d8bbf5-7b90-465c-935c-a8d5392e0b17" />  
+</div>
+
+<br>
+
+Preencha os campos:
+   - **Campo**: Aprovar Férias?
+   - **Operador**: Igual
+   - **Valor**: Sim
+
+<div align="center">
+  <img width="400" alt="image" src="https://github.com/user-attachments/assets/08322504-fe0d-4ce2-b5b7-909ae71e194a" />
+</div>
+
+<br>
+
+Observe que os campos disponíveis são os do formulário de interação criado no capítulo anterior. Agora, o bloco de interação tem um novo conector na parte inferior. Esse conector representa um fluxo alternativo, para quando a condição criada for false:
+
+<div align="center">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b530a03f-a6a9-47a8-b4c2-5445393801d2" />
+</div>
+
+<br>
+
+Com as alterações feitas corretamente, é possível conectar o bloco de interação aos blocos de status, seguindo a lógica de condição verdadeira para "**Aprovado**" e falsa para "**Reprovado**":
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/19f293a7-d588-4753-8c2e-16569aa445cb" />
+</div>
+
+<br>
+
+Salve e publique novamente. Uma nova versão do fluxo será criada:
+
+<div align="center">
+  <img width="400" alt="image" src="https://github.com/user-attachments/assets/2139e6fe-67b3-46ec-99b6-8f08e1a5dc72" />
+</div>
+
+<br>
+
+Para testar a nova versão do fluxo, repita os passos de teste do capítulo anterior e verifique se os status foram aplicados corretamente:
+
+<p align="center">
+
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/fa4acea9-3832-481e-a1f5-1a59e1adce9c" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/c986eeb5-3960-4470-b4df-9cfcc7421392" />
+</p>
+
+<br>
+
+É possível verificar o status pela timeline ou pela seção de informações do fluxo.
