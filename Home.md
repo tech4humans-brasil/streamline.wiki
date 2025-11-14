@@ -16,7 +16,7 @@ Se você não pode esperar para desenvolver, acesse o [Guia de Início Rápido](
   - [Integrações e APIs]() <sub>*Em breve*</sub>
   - [Gerenciamento de Usuários]() <sub>*Em breve*</sub>
 - ### Referência Técnica
-  - [Referência de API]() <sub>*Em breve*</sub>
+  - [Referência de API](https://github.com/tech4humans-brasil/streamline/wiki/Refer%C3%AAncia-de-API)
   - [Arquitetura Detalhada]() <sub>*Em breve*</sub>
   - [Componentes de Workflow]() <sub>*Em breve*</sub>
   - [Deploy e Produção]() <sub>*Em breve*</sub>
