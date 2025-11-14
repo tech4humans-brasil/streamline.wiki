@@ -13,13 +13,13 @@ Se você não pode esperar para desenvolver, acesse o [Guia de Início Rápido](
 - ### Guias de Uso
   - [Criando seu Primeiro Workflow](https://github.com/tech4humans-brasil/streamline/wiki/Criando-seu-Primeiro-Workflow)
   - [Incrementando seu Workflow](https://github.com/tech4humans-brasil/streamline/wiki/Incrementando-seu-Workflow)
-  - [Integrações e APIs]()  *Em breve*
-  - [Gerenciamento de Usuários]()  *Em breve*
+  - [Integrações e APIs]() <sub>*Em breve*</sub>
+  - [Gerenciamento de Usuários]() <sub>*Em breve*</sub>
 - ### Referência Técnica
-  - [Referência de API]()  *Em breve*
-  - [Arquitetura Detalhada]()  *Em breve*
-  - [Componentes de Workflow]()  *Em breve*
-  - [Deploy e Produção]()  *Em breve*
+  - [Referência de API]() <sub>*Em breve*</sub>
+  - [Arquitetura Detalhada]() <sub>*Em breve*</sub>
+  - [Componentes de Workflow]() <sub>*Em breve*</sub>
+  - [Deploy e Produção]() <sub>*Em breve*</sub>
 - ### Desenvolvimento
-  - [Guia de Desenvolvimento]()  *Em breve*
+  - [Guia de Desenvolvimento]() <sub>*Em breve*</sub>
   - [Guia de Contribuição](https://github.com/tech4humans-brasil/streamline/wiki/Guia-de-Contribui%C3%A7%C3%A3o)
