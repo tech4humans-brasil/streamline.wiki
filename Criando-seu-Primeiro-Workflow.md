@@ -2,23 +2,23 @@
 
 # Criando seu Primeiro Workflow
 
-Com o Streamline, você pode criar workflows sem precisar programar, utilizando triggers, requisições de APIs e assinaturas de documentos.
+Com o Streamline, você pode criar workflows sem precisar programar utilizando triggers, requisições de APIs e assinaturas de documentos.
 
 ## Acesse o Streamline
 
-Para criar seu primeiro workflow, é necessário ter acesso a uma instância do Streamline, seja ela em produção ou funcionando localmente.
+Para criar seu primeiro workflow, é necessário ter acesso a uma instância do Streamline, seja em produção ou funcionando localmente.
 
 Para aprender a instalar o projeto localmente, siga o [Guia de Início Rápido](https://github.com/tech4humans-brasil/streamline/wiki/Guia-de-In%C3%ADcio-R%C3%A1pido)
 
 Para colocar sua versão do Streamline em Produção, leia sobre [Deploy e Produção]()
 
-Neste tutorial você irá aprender a fazer um fluxo simples de requisição de férias, em que um funcionário vai abrir um ticket de solicitação e o RH vai responder aprovando ou recusando a requisição.
+Neste tutorial você irá aprender a fazer um fluxo simples de requisição de férias, em que um funcionário abrirá um ticket de solicitação e o RH responderá aprovando ou recusando a requisição.
 
 Para iniciar, é necessário criar um projeto para receber o fluxo.
 
 ## Crie um Projeto
 
-Todos os processos dentro do Streamline são criados dentro de projetos. Para acessá-los, você precisa clicar no ícone de pasta na página inicial:
+Todos os fluxos do Streamline são criados dentro de projetos. Para acessá-los, você precisa clicar no ícone de pasta na página inicial:
 
 <div align="center">
   <img width="1080" alt="print1-entrar-projetos" src="https://github.com/user-attachments/assets/0abc7e4f-d6f5-4f8f-93f7-f24dd95d649a" />
@@ -26,7 +26,7 @@ Todos os processos dentro do Streamline são criados dentro de projetos. Para ac
 
 <br>
 
-Ao clicar, você será redirecionado para a tela de projetos. Para criar seu projeto, clique em criar projeto:
+Ao clicar, você será redirecionado para a tela de projetos. Para criar seu projeto, clique em "**Criar projeto**":
 
 <div align="center">
   <img width="1080" alt="print2-criar-projeto" src="https://github.com/user-attachments/assets/e19db1da-0df2-4373-ae88-93d7e66f5519" />
@@ -50,14 +50,14 @@ Agora, é possível abrir o projeto:
 
 <br>
 
-Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Template de E-mail, Status e Agendamentos: 
+Inicialmente, o projeto está vazio. É possível criar **Fluxos**, **Formulários**, **Template de E-mail**, **Status** e **Agendamentos**: 
 
 <div align="center">
   <img width="1080" alt="print5-projeto-vazio" src="https://github.com/user-attachments/assets/8d8afb43-c4a8-476e-8ad8-c536365be92a" />
 </div>
 
 - **Fluxos**: Crie fluxos automatizados para envio de e-mails, integrações com times e processamento de tarefas recorrentes.
-- **Formulários**:  Os formulários são a base do sistema e são utilizados para capturar as informações necessárias ao longo do fluxo de processo. Eles permitem a definição de atividades e submissão de informações.
+- **Formulários**:  Os formulários são a base do sistema, usados para capturar as informações necessárias ao longo do fluxo de processo. Eles permitem a definição de atividades e submissão de informações.
   - **Formulário de Criação de Ticket (Criação)**: Este formulário é utilizado para criar novos tickets no sistema, permitindo a definição de parâmetros iniciais como descrição e outras informações que forem necessárias. 
     > *Exemplo: Enviar um e-mail para o solicitante informando que a solicitação foi aprovada.*
 
@@ -65,7 +65,7 @@ Inicialmente, o projeto está vazio. É possível criar Fluxos, Formulários, Te
     > *Exemplo: Após a criação de um ticket, o fluxo pode ser alterado para um fluxo de aprovação específico para determinado tipo de solicitação.*
 
 - **Template de E-mail**: Utilizados para a criação de templates de comunicação via email. Possibilidade de adicionar imagens, textos e placeholder.
-  - **Smart Values**: O Smart Values é uma funcionalidade que permite adicionar placeholders que terão a substituição dinâmica de variáveis em textos, usando dados específicos de uma atividade. Saiba mais em [Smart Values]()
+  - **Smart Values**: O Smart Values é uma funcionalidade que permite adicionar placeholders que terão substituição dinâmica de variáveis em textos e entradas de valor, usando dados específicos de uma atividade. Saiba mais em [Smart Values]()
 
     > *Exemplo: Olá, {{activity.#users.name}} -> Olá, Luis Ricardo*
 
@@ -112,18 +112,18 @@ Voltando à tela inicial do projeto, entre na aba **Formulários** e clique no b
 
 <br>
 
-Então, preencha os dados com os valores desejados:
+Preencha os dados com os valores desejados:
 
   - **Nome**: O nome do formulário
-  - **Ativo**: Se o formulário já estará ativo após a criação. É possível ativar depois;
-  - **Tipo**: Determina o que o formulário faz, onde será aplicado. Para abertura de tickets usa-se mais os tipos **Criação** para criar tickets e **Interação**, para solicitar dados durante as atividades do fluxo;
-  - **Domínio**: Identificação do formulário. Deve ser um valor único;
-  - **Responsáveis**: Equipe responsável pelo formulário, o formulário ficará acessível na páginas de ticket dessa equipe;
-  - **Status Inicial**: Qual o status inicial após criar um ticket. Status customizados podem ser criados na aba **Status** do projeto, mas para fluxos simples normalmente usa-se o "Em andamento";
-  - **Fluxo**: O fluxo que usará os dados do formulário. Neste caso, "Meu Primeiro Fluxo";
-  - **Quem pode ver**: As equipes que têm acesso ao formulário e consequentemente, ao uso do fluxo;
-  - **SLA (opcional)**: Tempo em dias para resolução do ticket;
-  - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário;
+  - **Ativo**: Se o formulário já estará ativo após a criação. É possível ativar depois
+  - **Tipo**: Determina o que o formulário faz e onde será aplicado. Para abertura de tickets usa-se mais os tipos **Criação** para criar tickets e **Interação**, para solicitar dados durante as atividades do fluxo
+  - **Domínio**: Identificação do formulário. Deve ser um valor único
+  - **Responsáveis**: Equipe responsável pelo formulário, o formulário ficará acessível na páginas de ticket dessa equipe
+  - **Status Inicial**: Define o status inicial após criar um ticket. Status customizados podem ser criados na aba **Status** do projeto, mas para fluxos simples normalmente usa-se o "Em andamento"
+  - **Fluxo**: O fluxo que usará os dados do formulário. Neste caso, "Meu Primeiro Fluxo"
+  - **Quem pode ver**: As equipes que têm acesso ao formulário e, consequentemente, ao uso do fluxo
+  - **SLA (opcional)**: Tempo em dias para resolução do ticket
+  - **Datas de Abertura e Fechamento (opcional)**: Período que o formulário estará disponível, caso seja necessário
 
 <div align="center">
   <img width="600" alt="print11-tela-criacao-formulario" src="https://github.com/user-attachments/assets/323af3a8-8ec1-4fb4-8f75-fa5be758046c" />
@@ -131,7 +131,7 @@ Então, preencha os dados com os valores desejados:
 
 <br>
 
-Após preencher, clique em "Salvar Alterações". Um botão de "Criar rascunho" vai aparecer, clique nele para acessar a tela de rascunho:
+Após preencher, clique em "Salvar Alterações". Um botão de "Criar rascunho" aparecerá, clique nele para acessar a tela de rascunho:
 
 <div align="center">
   <img width="800" alt="print12-criar-rascunho-formulario" src="https://github.com/user-attachments/assets/be205171-8afe-4c4b-a0e5-d3c1a25c5d45" />
@@ -392,7 +392,7 @@ Note que na timeline, o fluxo está aguardando a Aprovação do RH. Em um fluxo 
 
 <br>
 
-Escolha se vai aprovar ou não a solicitação e envie. Agora, é possível observar que o fluxo não solicita mais a interação, e no lugar há a resposta que escolhemos:
+Escolha se aprovará ou não a solicitação e envie. Agora, é possível observar que o fluxo não solicita mais a interação, e no lugar há a resposta que escolhemos:
 
 <div align="center">
   <img width="800" alt="image" src="https://github.com/user-attachments/assets/0524e48c-9e2c-4b1d-90c6-5f4d42667d3a" />
