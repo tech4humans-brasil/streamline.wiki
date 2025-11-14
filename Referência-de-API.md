@@ -1,6 +1,6 @@
 ***Streamline Wiki***
 
-# 📚 Referência da API: Streamline v1
+# 📚 Referência da API
 
 ## 🌐 Visão Geral do Azure Functions
 
