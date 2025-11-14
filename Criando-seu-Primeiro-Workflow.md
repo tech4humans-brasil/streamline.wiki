@@ -399,3 +399,15 @@ Escolha se vai aprovar ou não a solicitação e envie. Agora, é possível obse
 </div>
 
 <br>
+
+Também é possível visualizar a data e hora da resposta.
+
+Assim, finalizamos o fluxo, que funcionou como esperado. Porém, o status do continua como "**Em andamento**": 
+
+<div align="center">
+<img width="1080" alt="image" src="https://github.com/user-attachments/assets/54a7e1c6-e035-485d-ac84-1936fc12f950" />
+</div>
+
+<br>
+
+De fato, o fluxo criado não contempla alteração de status. Esta tópico será abordado no próximo capítulo.
