@@ -716,3 +716,20 @@ Início
       └→ NÃO: Enviar Email (Notificar Rejeição)
               → Alterar Status (Rejeitado)
 ```
+
+## 📊 Tabela Resumida de Blocos
+
+| Bloco | Nome no Frontend | Categoria | Assíncrono | Tem Alternativa | Permissão Especial |
+|-------|-----------------|-----------|------------|-----------------|-------------------|
+| Circle | _(Nó inicial)_ | Special | Não | Não | Não |
+| ChangeStatus | **Alterar status** | Flow | Não | Não | Não |
+| SendEmail | **Enviar e-mail** | Communication | Não | Não | Não |
+| Interaction | **Interação** | Communication | Sim* | Sim | Não |
+| Conditional | **Condicional** | Flow | Não | Sim | Não |
+| WebRequest | **Requisição Web** | Integration | Opcional | Sim | Não |
+| Script | **Script** | Automation | Não | Não | Sim (`workflow.script`) |
+| SwapWorkflow | **Trocar fluxo** | Flow | Não | Não | Não |
+| NewTicket | **Criar Novo ticket** | Automation | Não | Não | Não |
+| Clicksign | **Assinatura Clicksign** | Integration | Sim* | Não | Não |
+
+*Assíncrono no sentido que aguarda ação externa (resposta de formulário ou assinatura)
