@@ -2,7 +2,7 @@
 
 # Guia de Blocos de Workflow
 
-### 🎯 Nó Inicial (Start)
+## 🎯 Nó Inicial (Start)
 
 **O que faz**: Marca o início do workflow. Sempre presente e não pode ser removido.
 
@@ -20,7 +20,7 @@ Nome: "Fluxo de Aprovação de Compras"
 
 ---
 
-### 📝 Alterar status
+## 📝 Alterar status
 
 **O que faz**: Muda o status do ticket e notifica os usuários por email.
 
@@ -52,7 +52,7 @@ Cenário: Após aprovação, mudar status
 
 ---
 
-### 📧 Enviar e-mail
+## 📧 Enviar e-mail
 
 **O que faz**: Envia emails personalizados para uma ou mais pessoas usando templates.
 
@@ -94,7 +94,7 @@ Cenário: Notificar aprovação ao solicitante
 
 ---
 
-### 📋 Interação
+## 📋 Interação
 
 **O que faz**: Solicita que usuários específicos preencham um formulário. O workflow pausa até receber as respostas necessárias.
 
@@ -144,7 +144,7 @@ Cenário: Parecer de 3 diretores, mínimo 2 respostas
 
 ---
 
-### 🔀 Condicional
+## 🔀 Condicional
 
 **O que faz**: Avalia condições e decide qual caminho seguir (como um "Se/Então/Senão").
 
@@ -217,7 +217,7 @@ Cenário: Documento anexado?
 
 ---
 
-### 🌐 Requisição Web
+## 🌐 Requisição Web
 
 **O que faz**: Envia requisições HTTP para APIs externas e pode trazer dados de volta para o ticket.
 
@@ -283,7 +283,7 @@ Cenário: Avisar outro sistema sobre aprovação
 
 ---
 
-### ⚡ Script
+## ⚡ Script
 
 **O que faz**: Executa código JavaScript personalizado para lógicas complexas.
 
@@ -432,7 +432,7 @@ axios.post()
 
 ---
 
-### 🔄 Trocar fluxo
+## 🔄 Trocar fluxo
 
 **O que faz**: Finaliza o workflow atual e inicia outro workflow diferente no mesmo ticket.
 
@@ -476,7 +476,7 @@ Cenário: Compra normal → Compra urgente
 
 ---
 
-### ➕ Criar Novo ticket
+## ➕ Criar Novo ticket
 
 **O que faz**: Cria automaticamente um novo ticket relacionado, preenchendo campos com dados do ticket atual.
 
@@ -546,7 +546,7 @@ Resultado: 3 tickets criados, todos vinculados ao original
 
 ---
 
-### ✍️ Assinatura Clicksign
+## ✍️ Assinatura Clicksign
 
 **O que faz**: Envia documentos para assinatura digital através da plataforma Clicksign.
 
