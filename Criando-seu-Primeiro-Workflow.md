@@ -84,8 +84,8 @@ Para começar a criar um fluxo, clique no botão com "+" na aba de **Fluxos**:
 
 Nomeie o fluxo como desejar e clique em "Salvar Alterações". Após isso, clique em "Criar fluxo" para fazer a primeira versão:
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/dc8ff4c2-b4ac-4912-9a71-f14fc34f9122" alt="print7-criacao-do-fluxo" height="250"/>
-  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="250"/>
+  <img src="https://github.com/user-attachments/assets/dc8ff4c2-b4ac-4912-9a71-f14fc34f9122" alt="print7-criacao-do-fluxo" height="200"/>
+  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="200"/>
 </p>
 
 <br>
@@ -275,7 +275,7 @@ Agora, usando os dados dos formulários, podemos montar o fluxo.
 Para montar o fluxo, volte para a página do fluxo criado anteriormente e clique em "Criar fluxo":
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" height="250"/>
+  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" width="300"/>
 
 </div>
 
@@ -339,8 +339,24 @@ Salve e publique o fluxo, assim como fizemos com os formulários. Com o fluxo pu
 Para acessar a abertura de tickets, vá para o dashboard:
 
 <div align="center">
-
-<img width="300" alt="print21-voltar-para-dashboard" src="https://github.com/user-attachments/assets/b5a4e1d9-69ac-4f87-af18-423261a5dd7d" />
+  <img width="300" alt="print21-voltar-para-dashboard" src="https://github.com/user-attachments/assets/b5a4e1d9-69ac-4f87-af18-423261a5dd7d" />
 </div>
 
 <br>
+
+Clique em "**Novo Ticket**:
+
+<div align="center">
+<img width="750" alt="print22-clicar-novo-ticket" src="https://github.com/user-attachments/assets/0384a8ed-42ac-488c-a52c-9cf94a1cdc19" />
+</div>
+
+<br>
+
+Nesta tela, é possível observar os nomes das equipes. Os formulários de abertura de tickets ficam na página das equipes colocadas comos responsáveis de cada formulário. No exemplo, foi usada a equipe de DevOps. Você deve procurar qual esquipe é responsável pelo seu formulário. Se necessário, volte à tela de edição do formulário de criação:
+
+<div align="center">
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/6113732a-3277-4583-baf2-a1b4be83e432" />
+</div>
+
+<br>
+
