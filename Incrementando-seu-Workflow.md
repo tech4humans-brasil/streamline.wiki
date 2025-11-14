@@ -2,7 +2,7 @@
 
 #Incrementando seu Workflow
 
-Após criar seu primeiro fluxo, você notou que, mesmo com o fluxo finalizado, o status continuou em andamento. Além disso, a interação foi simples, com apenas formulários sendo respondidos. 
+Após **[criar seu primeiro fluxo](https://github.com/tech4humans-brasil/streamline/wiki/Criando-seu-Primeiro-Workflow)**, você notou que, mesmo com o fluxo finalizado, o status continuou **Em andamento**. Além disso, a interação foi simples, com apenas formulários sendo respondidos. 
 
 Nesse capítulo você aprende como adicionar **Status**, envio de e-mails usando **Templates de e-mail** e **Integrações** usando **APIs**.
 
