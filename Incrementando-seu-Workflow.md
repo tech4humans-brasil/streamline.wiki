@@ -141,5 +141,5 @@ Para testar a nova versão do fluxo, repita os passos de teste do capítulo ante
 
 É possível verificar o status pela timeline ou pela seção de informações do fluxo. Eles também são visíveis na listagem de tickets no Dashboard.
 
-Os status são uma ferramenta nuito útil para acompanhar o andamento dos processos dentro da plataforma, mas em muitas situações, os agentes devem ser notificados de outras maneiras. Por isso, enviar emails a cada passo pode ser uma ótima adição ao fluxo.
+Os status são uma ferramenta muito útil para acompanhar o andamento dos processos dentro da plataforma, mas em muitas situações, os envolvidos devem ser notificados de outras maneiras. Por isso, enviar emails em certos passos pode ser uma ótima adição ao fluxo.
 
