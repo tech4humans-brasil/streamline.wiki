@@ -733,3 +733,95 @@ Início
 | Clicksign | **Assinatura Clicksign** | Integration | Sim* | Não | Não |
 
 *Assíncrono no sentido que aguarda ação externa (resposta de formulário ou assinatura)
+
+## Boas Práticas
+
+### ✅ Nomenclatura Clara
+
+**BOM**:
+- "Enviar Email de Aprovação ao Solicitante"
+- "Verificar se Valor > R$ 10.000"
+- "Solicitar Parecer da Diretoria"
+
+**RUIM**:
+- "Email"
+- "Condição 1"
+- "Bloco de Interação"
+
+### ✅ Divida Workflows Grandes
+
+Se seu workflow tem mais de 10-15 blocos, considere:
+- Dividir em workflows menores
+- Usar "Trocar fluxo" para transições
+- Agrupar ações relacionadas
+
+### ✅ Use Condicionais Sabiamente
+
+```
+BOM:
+┌──────────────┐
+│ Condicional  │ → Duas ações diferentes
+│ Valor > 1000?│
+└──────────────┘
+
+EVITE:
+┌──────────────┐
+│ Condicional  │
+│ Tipo = A?    │ → Mais condicionais
+└──────────────┘   aninhadas...
+```
+
+**Melhor**: Use múltiplas condicionais em sequência do que aninhadas.
+
+### ✅ Teste Progressivamente
+
+1. Crie alguns blocos iniciais
+2. **Salve e teste**
+3. Adicione mais blocos
+4. **Teste novamente**
+5. Repita até concluir
+
+Não crie todo o workflow de uma vez!
+
+### ✅ Marque Blocos como Visíveis Estrategicamente
+
+**Marque como visível**:
+- Mudanças de status importantes
+- Interações com usuários
+- Marcos importantes do processo
+
+**Não marque como visível**:
+- Requisições técnicas
+- Validações internas
+- Scripts de cálculo
+
+### ✅ Planeje Antes de Construir
+
+1. **Desenhe no papel** o fluxo desejado
+2. **Liste as ações** necessárias
+3. **Identifique condições** e ramificações
+4. **Então construa** no sistema
+
+### ❌ Evite Complexidade Excessiva
+
+- Múltiplas condicionais seguidas podem confundir
+- Considere usar Script para lógicas muito complexas
+- Mantenha fluxos legíveis
+
+### ❌ Não Crie Loops
+
+O sistema não permite loops infinitos:
+```
+PROIBIDO:
+Bloco A → Bloco B → Bloco A (loop)
+```
+
+### ❌ Não Esqueça Caminhos Alternativos
+
+Se usa saída vermelha em Condicional:
+```
+SEMPRE conecte ambas as saídas:
+┌──────────────┐
+│ Condicional  │──○ Verde → Algo
+└──────────────┘
+        └──○ Vermelho → Outro algo
