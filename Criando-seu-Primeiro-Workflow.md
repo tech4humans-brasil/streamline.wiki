@@ -410,4 +410,4 @@ Assim, finalizamos o fluxo, que funcionou como esperado. Porém, o status do con
 
 <br>
 
-De fato, o fluxo criado não contempla alteração de status. Esta tópico será abordado no **[próximo capítulo](https://github.com/tech4humans-brasil/streamline/wiki/Incrementando-seu-Workflow)**.
+De fato, o fluxo criado não contempla alteração de status. Este tópico será abordado no **[próximo capítulo](https://github.com/tech4humans-brasil/streamline/wiki/Incrementando-seu-Workflow)**.
