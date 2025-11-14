@@ -275,7 +275,7 @@ Agora, usando os dados dos formulários, podemos montar o fluxo.
 Para montar o fluxo, volte para a página do fluxo criado anteriormente e clique em "Criar fluxo":
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" width="300"/>
+  <img src="https://github.com/user-attachments/assets/0c12a50a-50b9-45a8-8d97-b11c172b061f" alt="print8-fluxo-criado" width=400"/>
 
 </div>
 
@@ -360,3 +360,42 @@ Nesta tela, é possível observar os nomes das equipes. Os formulários de abert
 
 <br>
 
+Agora ache e clique no formulário "**Meu Primeiro Formulário**", ou o nome que colocou no formulário de inscrição:
+
+<div align="center">
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/86c38ea8-3b70-4bd2-9f2d-34370fe81d2b" />
+</div>
+
+<br>
+
+Preencha o formulário com as informações e clique em "**Enviar**":
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f9df27a6-220b-47d0-9e27-a288edf51314" />
+</div>
+
+<br>
+
+Ao enviar, somos redirecionados para a tela do ticket criado, em que é possível visualizar as informações e andamento do fluxo, através da timeline:
+
+<div align="center">
+<img width="1080" alt="image" src="https://github.com/user-attachments/assets/f1326abd-bfb2-48ad-bb3b-c5fe1c8c57d3" />
+</div>
+
+<br>
+
+Note que na timeline, o fluxo está aguardando a Aprovação do RH. Em um fluxo real, apenas o setor de RH seria capaz de responder esta etapa. No nosso exemplo, iremos clicar em "**Responder**" para preencher o formulário de interação que criamos.
+
+<div align="center">
+  <img width="1080" alt="image" src="https://github.com/user-attachments/assets/cd5ace21-7e68-4616-bc31-2ac1773f5673" />
+</div>
+
+<br>
+
+Escolha se vai aprovar ou não a solicitação e envie. Agora, é possível observar que o fluxo não solicita mais a interação, e no lugar há a resposta que escolhemos:
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/0524e48c-9e2c-4b1d-90c6-5f4d42667d3a" />
+</div>
+
+<br>
