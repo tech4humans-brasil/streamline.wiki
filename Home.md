@@ -12,7 +12,7 @@ Se você não pode esperar para desenvolver, acesse o [Guia de Início Rápido](
 
 - ### Guias de Uso
   - [Criando seu Primeiro Workflow](https://github.com/tech4humans-brasil/streamline/wiki/Criando-seu-Primeiro-Workflow)
-  - [Adicionando Status ao Workflow]()
+  - [Incrementando seu Workflow]()
   - [Usando Smart Values]()
   - [Integrações e APIs]()
   - [Gerenciamento de Usuários]()
