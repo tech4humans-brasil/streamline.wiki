@@ -17,7 +17,7 @@ Se você não pode esperar para desenvolver, acesse o [Guia de Início Rápido](
   - [Usando Smart Values](https://github.com/tech4humans-brasil/streamline/wiki/Usando-Smart-Values)
 - ### Referência Técnica
   - [Referência de API](https://github.com/tech4humans-brasil/streamline/wiki/Refer%C3%AAncia-de-API)
-  - [Arquitetura Detalhada](https://github.com/tech4humans-brasil/streamline/wiki/Arquitetura-Detalhada) <sub>*Work in Progress*</sub>
+  - [Arquitetura Detalhada](https://github.com/tech4humans-brasil/streamline/wiki/Arquitetura-Detalhada)
   - [Componentes de Workflow]() <sub>*Em breve*</sub>
   - [Deploy e Produção]() <sub>*Em breve*</sub>
 - ### Desenvolvimento
