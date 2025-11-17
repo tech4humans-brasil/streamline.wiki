@@ -1,6 +1,6 @@
 ***Streamline Wiki***
 
-#Incrementando seu Workflow
+# Incrementando seu Workflow
 
 Após **[criar seu primeiro fluxo](https://github.com/tech4humans-brasil/streamline/wiki/Criando-seu-Primeiro-Workflow)**, você notou que, mesmo com o fluxo finalizado, o status continuou **Em andamento**. Além disso, a interação foi simples, com apenas formulários sendo respondidos. 
 
@@ -132,7 +132,6 @@ Salve e publique novamente. Uma nova versão do fluxo será criada:
 Para testar a nova versão do fluxo, repita os passos de teste do capítulo anterior e verifique se os status foram aplicados corretamente:
 
 <p align="center">
-
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/fa4acea9-3832-481e-a1f5-1a59e1adce9c" />
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/c986eeb5-3960-4470-b4df-9cfcc7421392" />
 </p>
@@ -141,5 +140,139 @@ Para testar a nova versão do fluxo, repita os passos de teste do capítulo ante
 
 É possível verificar o status pela timeline ou pela seção de informações do fluxo. Eles também são visíveis na listagem de tickets no Dashboard.
 
-Os status são uma ferramenta muito útil para acompanhar o andamento dos processos dentro da plataforma, mas em muitas situações, os envolvidos devem ser notificados de outras maneiras. Por isso, enviar emails em certos passos pode ser uma ótima adição ao fluxo.
+Os status são uma ferramenta muito útil para acompanhar o andamento dos processos dentro da plataforma, mas em muitas situações, os envolvidos devem ser notificados de outras maneiras. Por isso, enviar e-mails em certos passos pode ser uma ótima adição ao fluxo.
 
+## Crie um Template de E-mail
+
+No contexto do exemplo de fluxo, imagine que seja necessário avisar a contabilidade através de um e-mail quando uma solicitação de férias for aprovada. O streamline tem a opção de criar um template de e-mail, que será usado dentro do fluxo para atender essa necessidade.
+
+Para criar, vá a tela inicial do projeto, clique na aba template de e-mail e no botão de "+":
+
+<div align="center">
+<img width="800" alt="print30-aba-email-template" src="https://github.com/user-attachments/assets/44314897-76b0-4d47-b258-4016ddf40438" />
+</div>
+
+<br>
+
+A página de edição template será aberta:
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/09034343-9a47-4596-80d3-9a7c5058b88f" />
+</div>
+
+<br>
+
+É possível observar os seguintes itens:
+ - **Domínio**: Identificador do template de e-mail.
+ - **Assunto**: É o assunto do e-mail. Aceita Smart Values
+ - **Layout**: Campo de edição do corpo do template. No menu  do lado direito é possível adicionar elementos, criar camadas e classes.
+
+Para nosso exemplo iremos preencher o domínio com **ferias-contabilidade**. Para o assunto, é interessante colocar o nome do colaborador solicitante. Podemos obter essa informação através dos Smart Values, que vão mudar de acordo com cada ticket aberto. Para acessar a lista de Smart Values, clique no botão de interrogação ao lado do botão de "**Salvar Alterações**":
+
+<div align="center">
+<img width="800" alt="print31-acessar-smart-values" src="https://github.com/user-attachments/assets/f4c985ec-c136-470b-a0da-4d08bd5f77c3" />
+</div>
+
+<br>
+
+Será aberto um guia para os Smart Values e uma lista de campos disponíveis. Encontre o campo de nome de usuário e copie o valor:
+
+<div align="center">
+<img width="400" alt="print32-copiar-smart-values" src="https://github.com/user-attachments/assets/0b0af035-4443-49bc-afeb-ef0ef3014f32" />
+</div>
+
+<br>
+
+Com o Smart Value copiado, feche a aba de Smart Values e preencha o assunto com **Férias Colaborador | ${{*activity.#users.name*}}**.
+
+Quando o fluxo enviar o e-mail, substituirá **${{activity.#users.name}}** pelo nome do solicitante do ticket.
+
+<div align="center">
+<img width="1080" alt="image" src="https://github.com/user-attachments/assets/83d09d09-6c0d-41e2-8d5f-08a87f42dc51" />
+</div>
+
+<br>
+
+Do mesmo modo, podemos usar os Smart Values no **Layout**. Por simplicidade, iremos apenas adicionar um texto dizendo as datas de início e fim das férias.
+
+Quando os valores são customizados, como por exemplo os campos dos formulários, utilizamos os identificadores criados em tais campos. No formulário de criação adicionamos **startdate** e **enddate**.
+
+Clique no ícone de "+" e arraste o bloco de "**Text**" para o corpo:
+
+<div align="center">
+<img width="800" alt="print33-adicionar-texto" src="https://github.com/user-attachments/assets/0e2871dd-eae3-47f1-83d1-b39f24fa6df5" />
+</div>
+
+<br>
+
+No bloco de texto, escreva "Data das férias é de ${{actvity.startdate}} até ${{activity.enddate}}":
+
+<div align="center">
+<img width="1080" alt="image" src="https://github.com/user-attachments/assets/f52c8ad2-6619-429c-95ce-dff80e1f86b7" />
+</div>
+
+<br>
+
+Existem várias possibilidades de Smart Values, elementos de Layout e formatação. Explore essas possibilidades se desejar. Após ter o Layout finalizado, clique em "**Salvar Alterações**". Volte à tela inicial do projeto e confira se o template está listado:
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fa81fad0-0f0f-4b49-8c1f-30902e8876f2" />
+</div>
+
+<br>
+
+Agora, volte ao fluxo do projeto e altere a última versão (clique no ícone de lápis na aba de Fluxos, na tela de versões e na visualização do fluxo). Na tela de edição do fluxo, remova o conector entre o bloco de interação e o bloco de status Aprovado (clique na seta e no X):
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/f07bff97-ff6f-493f-b6c9-e7abd52b09e1" />
+</div>
+
+<br>
+
+Adicione um bloco de enviar e-mail no lugar do conector removido:
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/0c46aa1e-ffe7-4515-97d9-8aac06e30cb3" />
+</div>
+
+<br>
+
+Clique no botão de configuração e insira as seguintes informações:
+ - **Nome**: Notificação à Contabilidade
+ - **Email do remetente**: noreply@tech4h.com.br
+ - **Destinatário**: Solocitante (apenas para simular o email da contabilidade).
+ - **Template de Email**: ferias-contabilidade
+
+<div align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/eefd1f62-97d6-46fe-a30d-9b778be5d1e9" />
+</div>
+
+<br>
+
+Salve as configurações, verifique se o bloco de e-mail não tem o ícone de exclamação de erro, salve a nova versão e publique:
+
+<div align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/6e0e2857-7713-4dd6-b32e-b6d88beeffea" />
+</div>
+
+<br>
+
+Teste novamente o fluxo, aprovando as férias. A linha do tempo deve estar assim:
+
+<div align="center">
+<img width="821" height="511" alt="image" src="https://github.com/user-attachments/assets/7d9a7db7-f095-4000-a34c-a72e3d1fbb3f" />
+</div>
+
+<br>
+
+Verifique se o e-mail chegou na sua caixa de entrada:
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/46321e67-8008-4b04-9523-2a0e7ba4bfad" />
+</div>
+
+<br>
+
+Além do envio de e-mails, o streamline oferece suporte à integrações via API. Uma das possibilidades é o envio de mensagens no Discord, que será mostrado a seguir.
+
+## Crie uma Integração
