@@ -4,7 +4,7 @@
 
 ## Smart Values
 
-**Smart Values** (ou Smart Values) são códigos especiais que são automaticamente substituídos por dados reais do ticket.
+**Smart Values** são códigos especiais que são automaticamente substituídos por dados reais do ticket.
 
 ### Sintaxe
 
