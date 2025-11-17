@@ -1441,3 +1441,48 @@ admin.config.clicksign = {
 #### Código de Referência
 - Backend: `Backend/src/functions/queues/Clicksign.ts`
 - Service: `Backend/src/services/clicksign.ts`
+
+## Fluxo de Conexões
+
+### Tipos de Conexões
+
+Cada bloco pode ter até duas saídas:
+
+#### 1. Saída Padrão (Default Source)
+- Cor: Verde
+- Propriedade: `next["default-source"]`
+- Quando: Execução bem-sucedida ou condição verdadeira
+- Usado por: TODOS os blocos
+
+#### 2. Saída Alternativa (Alternative Source)
+- Cor: Vermelha
+- Propriedade: `next["alternative-source"]`
+- Quando: Erro, falha ou condição falsa
+- Usado por: `Conditional`, `WebRequest`, `Interaction`
+
+### Estrutura de Conexão
+```typescript
+{
+  next: {
+    "default-source": "bloco-destino-id",      // ID do próximo bloco
+    "alternative-source": "bloco-alternativo-id" // ID do bloco alternativo (opcional)
+  }
+}
+```
+
+## 🔗 Recursos Adicionais
+
+### Modelos de Dados
+- WorkflowDraft: `Backend/src/models/client/WorkflowDraft.ts`
+- Activity: `Backend/src/models/client/Activity.ts`
+- Form: `Backend/src/models/client/FormDraft.ts`
+
+### Implementações Frontend
+- Workflow Editor: `Frontend/src/pages/Portal/WorkflowDraft/`
+- Flow Panel: `Frontend/src/components/molecules/Workflow/FlowPanel/`
+- Node Components: `Frontend/src/components/atoms/Workflow/Nodes/`
+
+### Processadores Backend
+- Queues: `Backend/src/functions/queues/`
+- Middlewares: `Backend/src/middlewares/queue.ts`
+- Utilities: `Backend/src/utils/sendNextQueue.ts`
