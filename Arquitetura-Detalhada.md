@@ -147,21 +147,3 @@ IaC/
 </div>
 
 <br>
-
-### Componentes
-
-#### Frontend (React)
-
-<div align="center">
-<img width="1080" alt="componentes-front" src="https://github.com/user-attachments/assets/dfe9b9c9-bf42-472a-a7e1-c6844d62dfdf" />
-</div>
-
-<br>
-
-#### Backend
-
-<div align="center">
-<img width="1080" alt="componentes-back" src="https://github.com/user-attachments/assets/84bcfca3-7433-420b-9920-b4953adc6961" />
-</div>
-
-<br>
