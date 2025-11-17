@@ -279,6 +279,8 @@ Além do envio de e-mails, o streamline oferece suporte à integrações via API
 
 Parar criar uma integração com o Discord, é necessário criar um webhook, que será usado para enviar mensagens sobre as novas solicitações em um canal específico.
 
+### Crie um Webhook
+
 Usaremos o [Discohook](https://discohook.org/) para criar o payload da mensagem que queremos enviar.
 
 Dentro do Discohook é possível visualizar como a mensagem será exibida no Discord. Na tela inicial, apague tudo que se encontra em **Webhook URL** e **Content** e clique no "**X**" do Embed 2:
@@ -343,4 +345,48 @@ json
   "attachments": []
 }
 ```
+
+Este bloco é um payload JSON, que consiste em um objeto raiz encapsulado por chaves `{}`, em que cada elemtno é um par chave-valor. Neste exemplo, temos as seguintes chaves:
+
+- **Content**: valor `null`, pois não há texto direto na mensagem
+- **Embeds**: é uma lista de caixas de texto, como na imagem exemplo, em que temos somente um item, que possui **title**, **description** e **color**.
+- **Attachments**: valor `[]`, pois não há arquivos anexados à mensagem, então a lista fica vazia.
+
+Podemos manipular essses items livremente com o auxílio do Discohook. Foram nesses campos que inserimos os Smart Values que o Streamline substituirá por informações oriundas do ticket.
+
+## Adicione a Integração ao Fluxo
+
+De volta à edição de fluxo (*Projetos > Selecione o Projeto > Aba Fluxos > Editar > Editar Versão > Editar*), iremos adicionar o bloco de **Requisição Web**. Primeiro, apague a conexão entre o início do processo e o bloco de **Interação**:
+
+<div align="center">
+<img width="800" height="219" alt="image" src="https://github.com/user-attachments/assets/4b8683ba-9ac2-4896-a6c6-c1e1ac5727dd" />
+</div>
+
+<br>
+
+Agora, adicione um bloco de **Requisição Web** no espaço que foi aberto:
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/67007593-9055-40ee-a0b9-022c94335874" />
+</div>
+
+<br>
+
+Clique para configurar o bloco de requisição Web. Preencha os campos com:
+
+-**Nome**: Webhook Discord
+-**Assíncrono**: Desmarcado (é usado quando espera-se uma resposta da requisição)
+-**URL**: URL que vai receber a requisição, iremos obtê-la a seguir
+-**Método**: POST
+-**Corpo**: O payload criado anteriormente
+-**Headers**: Se a requisição precisa de cabecalho, você adiciona os valores aqui
+-**Alterar campos da atividade**: caso queira que a resposta da requisição preencha algum campo da atividade, configure aqui
+
+<div align="center">
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/5954e406-0d7c-4c7b-8c32-0f6c12a1f7cd" />
+</div>
+
+<br>
+
+## Obtenha a URL do payload
 
