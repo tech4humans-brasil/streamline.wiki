@@ -276,3 +276,71 @@ Verifique se o e-mail chegou na sua caixa de entrada:
 Além do envio de e-mails, o streamline oferece suporte à integrações via API. Uma das possibilidades é o envio de mensagens no Discord, que será mostrado a seguir.
 
 ## Crie uma Integração
+
+Parar criar uma integração com o Discord, é necessário criar um webhook, que será usado para enviar mensagens sobre as novas solicitações em um canal específico.
+
+Usaremos o [Discohook](https://discohook.org/) para criar o payload da mensagem que queremos enviar.
+
+Dentro do Discohook é possível visualizar como a mensagem será exibida no Discord. Na tela inicial, apague tudo que se encontra em **Webhook URL** e **Content** e clique no "**X**" do Embed 2:
+
+<div align="center">
+  <img width="1080" alt="print33-discohook" src="https://github.com/user-attachments/assets/306c8c38-022b-4503-aea5-027e195037a5" />
+</div>
+
+<br>
+
+Dentro do Embed 1, com o qual trabalharemos, temos a seguinte visualização:
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fa65cd66-f13a-48a0-bb35-a33cee038c2c" />
+</div>
+
+<br>
+
+O objetivo é criar um título e descrição para o card que será publicado no Discord. Para isso, podemos usar os Smart Values, assim como foi feito no template do e-mail. Preencha, nos campos:
+
+- **Title**: `Novo Pedido de Férias - ${{activity.#users.name}} - ${{activity.protocol}}`
+- **Description**: `O colaborador ${{activity.#users.name}} pediu férias no período de ${{activity.startdate}} até ${{activity.enddate}}, acesse a plataforma do Streamline para interagir como ticket!`
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f6e552b4-8b22-45d0-8f06-2072e434857f" />
+</div>
+
+<br>
+
+É possível observar do lado direito o preview da mensagem:
+
+<div align="center">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4430a9ba-5b2f-412e-9e83-eaf1f4a64e1e" />
+</div>
+
+<br>
+
+Não se preocupe, os Smart Values serão substituídos por valores reais durante a execução.
+
+Clique no botão de **JSON Data Editor** (se não achar role um pouco a tela para baixo) e copie o conteúdo para pegar o payload em formato JSON da mensagem.
+
+<div align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/68e913eb-0a5f-4451-8706-d334679a759d" />
+</div>
+
+<br>
+
+Você também pode copiar do trecho abaixo:
+
+```
+json
+
+{
+  "content": null,
+  "embeds": [
+    {
+      "title": "Novo Pedido de Férias - ${{activity.#users.name}} - ${{activity.protocol}}",
+      "description": "O colaborador ${{activity.#users.name}} pediu férias no período de ${{activity.startdate}} até ${{activity.enddate}}, acesse a plataforma do Streamline para interagir como ticket!",
+      "color": 5814768
+    }
+  ],
+  "attachments": []
+}
+```
+
