@@ -375,7 +375,7 @@ Agora, adicione um bloco de **Requisição Web** no espaço que foi aberto:
 Clique para configurar o bloco de requisição Web. Preencha os campos com:
 
 -**Nome**: Webhook Discord
--**Assíncrono**: Desmarcado (é usado quando espera-se uma resposta da requisição)
+-**Assíncrono**: Desmarcado (Requisição síncrona aguarda a resposta para prosseguir, a assíncrona envia e não espera, deixando o processamento ocorrer em paralelo).
 -**URL**: URL que vai receber a requisição, iremos obtê-la a seguir
 -**Método**: POST
 -**Corpo**: O payload criado anteriormente
@@ -390,3 +390,64 @@ Clique para configurar o bloco de requisição Web. Preencha os campos com:
 
 ## Obtenha a URL do payload
 
+A URL é necessária para o bloco saber para quem enviar os dados. Em nosso caso, precisamos da URL do servidor em que queremos enviar as mensagens. Essa URL é disponibilizada pelo Discord com o nome de **Webhook**. Em qualquer servidor, você pode adquirir o **Webhook**:
+
+- Vá às **Configurações de Usuário**:
+
+<div align="center">
+  <img width="400" alt="image" src="https://github.com/user-attachments/assets/2b3d8822-bb85-41f9-9b9f-cccadbb79da3" />
+</div>
+
+<br>
+
+- Entre em **Avançado** e habilite o **Modo desenvolvedor**:
+
+<div align="center">
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/45689659-3570-4b36-85bb-9692a745c2aa" />
+</div>
+
+<br>
+
+Isso habilita novas opções de configuração de servidores e canais.
+
+Os Webhooks são para canais, ou seja, cada canal possui um ou mais deles. Para este exemplo, usaremos o servidor "**Monitoramento DevOps**:
+
+<div align="center">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/abd07e43-8c50-4e3e-8eb2-35ad218ac157" />
+</div>
+
+<br>
+
+Clique na engrenagem ao lado do nome do canal de texto e em integrações, chegando a essa tela:
+
+<div align="center">
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/0c32b605-d23d-4cc7-9a16-ffcb87a0955e" />
+</div>
+
+<br>
+
+Clique em Webhooks e **Novo webhook**:
+
+<div align="center">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ea3d5240-b4aa-4803-8faf-4ebe36ff51d8" />
+</div>
+
+<br>
+
+Um novo hook será criado no final da lista, com o nome de **Captain Hook**. Clique nele para configurá-lo:
+
+<div align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/d58b1a0b-48ce-4237-a039-1605ffd3b042" />
+</div>
+
+<br>
+
+Troque o nome para **Hook Demo Férias** e copie o URL clicando no botão **Copiar URL webhook**.
+
+Volte ao fluxo e copie o link no Streamline:
+
+<div align="center">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/3338cb89-5404-4e77-944d-2f8c0b5e444f" />
+</div>
+
+<br>
