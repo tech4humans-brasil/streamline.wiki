@@ -465,7 +465,7 @@ O fluxo final deve ser algo parecido com isso:
 Salve as alterações e publique. Teste novamente o fluxo. Ao criar o ticket, o canal que você criou o webhook deve ter recebido uma mensagem com os dados do ticket:
 
 <div align="center">
-  <img width="603" height="156" alt="image" src="https://github.com/user-attachments/assets/84a09547-289c-419b-9adb-579bf2510541" />
+  <img width="600" alt="image" src="https://github.com/user-attachments/assets/84a09547-289c-419b-9adb-579bf2510541" />
 </div>
 
 <br>
