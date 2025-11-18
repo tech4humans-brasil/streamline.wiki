@@ -444,10 +444,30 @@ Um novo hook será criado no final da lista, com o nome de **Captain Hook**. Cli
 
 Troque o nome para **Hook Demo Férias** e copie o URL clicando no botão **Copiar URL webhook**.
 
-Volte ao fluxo e copie o link no Streamline:
+Volte ao fluxo copie o link no fluxo e salve as configurações:
 
 <div align="center">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/3338cb89-5404-4e77-944d-2f8c0b5e444f" />
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/3338cb89-5404-4e77-944d-2f8c0b5e444f" />
 </div>
 
 <br>
+
+## Finalizando o Fluxo
+
+O fluxo final deve ser algo parecido com isso:
+
+<div align="center">
+  <img width="1837" height="365" alt="image" src="https://github.com/user-attachments/assets/bc425179-5213-4ff2-be40-701e8f075fbe" />
+</div>
+
+<br>
+
+Salve as alterações e publique. Teste novamente o fluxo. Ao criar o ticket, o canal que você criou o webhook deve ter recebido uma mensagem com os dados do ticket:
+
+<div align="center">
+  <img width="603" height="156" alt="image" src="https://github.com/user-attachments/assets/84a09547-289c-419b-9adb-579bf2510541" />
+</div>
+
+<br>
+
+Com isso, finalizamos o tutorial básico de criação dos fluxos do Streamline. Para saber mais leia sobre todos os [Tipos Blocos](https://github.com/tech4humans-brasil/streamline/wiki/Guia-de-Blocos-de-Workflow) e [Smart Values](https://github.com/tech4humans-brasil/streamline/wiki/Usando-Smart-Values)
