@@ -306,6 +306,8 @@ Cenário: Avisar outro sistema sobre aprovação
 
 ## ⚡ Script
 
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/1e60fddc-81cc-4637-a364-a0cbd90eea1c" />
+
 **O que faz**: Executa código JavaScript personalizado para lógicas complexas.
 
 **Quando usar**:
