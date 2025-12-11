@@ -682,6 +682,98 @@ Cenário: Orçamento para aprovação
 > 📌 **Nota**: O workflow continua imediatamente. Não aguarda as assinaturas.
 
 ---
+## ⏱️ Aguardar
+
+**O que faz**: Pausa a execução do workflow por um período de tempo específico antes de continuar.
+
+**Quando usar**:
+- Aguardar processamento de sistemas externos
+- Criar intervalos entre notificações
+- Dar tempo para correções ou ajustes
+- Respeitar rate limits de APIs
+- Implementar períodos de espera obrigatórios
+
+**Como configurar**:
+
+1. **Nome**: Descreva o motivo da espera (Ex: "Aguardar Processamento")
+2. **Tempo**: Quantidade de tempo a aguardar
+3. **Unidade**: Selecione a unidade de tempo
+   - **Segundos**: Para esperas curtas
+   - **Minutos**: Para intervalos médios
+   - **Horas**: Para esperas longas
+   - **Dias**: Para períodos extensos
+4. **Visível**: Se deve aparecer na linha do tempo
+
+**Exemplo prático 1** - Aguardar Processamento:
+```
+Cenário: Após enviar dados, aguardar processamento externo
+├─ Nome: "Aguardar Processamento do Pagamento"
+├─ Tempo: 5
+├─ Unidade: Minutos
+└─ Visível: Sim
+
+Resultado: Workflow pausa por 5 minutos antes de verificar o status
+```
+
+**Exemplo prático 2** - Lembretes Escalonados:
+```
+Cenário: Enviar lembretes com 24h de intervalo
+├─ Enviar Email (Primeira Notificação)
+├─ Aguardar
+│   ├─ Nome: "Aguardar 1 dia"
+│   ├─ Tempo: 1
+│   └─ Unidade: Dias
+├─ Enviar Email (Segundo Lembrete)
+├─ Aguardar
+│   ├─ Nome: "Aguardar mais 1 dia"
+│   ├─ Tempo: 1
+│   └─ Unidade: Dias
+└─ Enviar Email (Último Lembrete)
+```
+
+**Exemplo prático 3** - Prazo para Correção:
+```
+Cenário: Dar tempo para correção antes de cancelar
+├─ Condicional (Documento Válido?)
+└─ Se NÃO:
+    ├─ Enviar Email (Solicitar Correção)
+    ├─ Aguardar
+    │   ├─ Nome: "Prazo de 3 dias para Correção"
+    │   ├─ Tempo: 3
+    │   └─ Unidade: Dias
+    └─ Alterar Status (Cancelado)
+```
+
+**Exemplo prático 4** - Respeitar Rate Limit:
+```
+Cenário: Fazer múltiplas consultas respeitando limite da API
+├─ Requisição Web (Consulta Cliente 1)
+├─ Aguardar
+│   ├─ Nome: "Intervalo entre chamadas"
+│   ├─ Tempo: 30
+│   └─ Unidade: Segundos
+├─ Requisição Web (Consulta Cliente 2)
+├─ Aguardar
+│   ├─ Tempo: 30
+│   └─ Unidade: Segundos
+└─ Requisição Web (Consulta Cliente 3)
+```
+
+**Comportamento**:
+1. Workflow atinge o bloco Aguardar
+2. Sistema agenda a continuação para o tempo especificado
+3. Bloco é marcado como concluído
+4. Após o tempo, próximo bloco é executado automaticamente
+
+**Diferenças importantes**:
+- **Aguardar**: Tempo fixo, automático
+- **Interação**: Aguarda ação humana, pode ter SLA
+
+> 💡 **Dica**: Use para dar tempo para processos assíncronos ou criar intervalos naturais entre ações.
+
+> 📌 **Nota**: Durante a espera, o workflow fica pausado mas não bloqueia outros processos do sistema.
+
+---
 
 ## Conectando Blocos
 
