@@ -684,6 +684,8 @@ Cenário: Orçamento para aprovação
 ---
 ## ⏱️ Aguardar
 
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/7c0ae87e-185b-4a8a-87b9-cf6389e3e2a7" />
+
 **O que faz**: Pausa a execução do workflow por um período de tempo específico antes de continuar.
 
 **Quando usar**:
