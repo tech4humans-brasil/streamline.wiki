@@ -881,7 +881,145 @@ O script pode usar `console.log()` que aparecerá nos logs do Azure Functions:
 
 ---
 
-### 8. SwapWorkflow (Trocar Workflow)
+### 8. Delay (Aguardar)
+
+**Nome no Frontend**: **Aguardar**  
+**Categoria**: Flow  
+**Tipo**: `delay`  
+**Ícone**: Relógio (Time)  
+**Fila**: `Delay`
+
+#### Descrição
+Pausa a execução do workflow por um período de tempo específico antes de continuar para o próximo bloco. Útil para criar intervalos entre ações ou aguardar processamentos assíncronos.
+
+#### Propriedades
+```typescript
+interface IDelay {
+  name: string;              // Nome do bloco
+  time_value: number;        // Quantidade de tempo
+  time_unit: "seconds" | "minutes" | "hours" | "days"; // Unidade
+  visible: boolean;          // Visível no timeline
+}
+```
+
+#### Comportamento
+
+1. **Cálculo do Tempo**:
+   - Converte o tempo configurado para milissegundos
+   - `seconds`: value × 1000
+   - `minutes`: value × 60 × 1000
+   - `hours`: value × 60 × 60 × 1000
+   - `days`: value × 24 × 60 × 60 × 1000
+
+2. **Agendamento**:
+   - Agenda a publicação do próximo bloco na fila
+   - Utiliza o sistema de mensagens agendadas do Azure Service Bus
+   - O delay é aplicado na propriedade `scheduledEnqueueTimeUtc`
+
+3. **Execução**:
+   - Marca bloco atual como `finished`
+   - Salva atividade
+   - Próximo bloco será executado após o tempo especificado
+
+4. **Tratamento de Erro**:
+   - Se houver erro, segue caminho `alternative-source` (se existir)
+   - Marca status como `error` e registra mensagem
+
+#### Unidades de Tempo Disponíveis
+- **Segundos**: Para delays curtos (ex: testes, validações rápidas)
+- **Minutos**: Para intervalos médios (ex: aguardar processamento)
+- **Horas**: Para delays longos (ex: período comercial)
+- **Dias**: Para delays muito longos (ex: períodos de espera legal)
+
+#### Exemplos de Uso
+
+**Exemplo 1: Aguardar Processamento Externo**
+```
+Cenário: Após enviar requisição, aguardar processamento
+├─ Requisição Web (Processar Pagamento)
+├─ Delay
+│   ├─ Nome: "Aguardar Processamento"
+│   ├─ Tempo: 5
+│   ├─ Unidade: Minutos
+│   └─ Visível: Sim
+└─ Requisição Web (Verificar Status do Pagamento)
+```
+
+**Exemplo 2: Intervalo Entre Notificações**
+```
+Cenário: Enviar lembretes com intervalo
+├─ Enviar Email (Primeira Notificação)
+├─ Delay
+│   ├─ Nome: "Aguardar 24 horas"
+│   ├─ Tempo: 1
+│   └─ Unidade: Dias
+├─ Enviar Email (Lembrete)
+├─ Delay
+│   ├─ Nome: "Aguardar mais 24 horas"
+│   ├─ Tempo: 1
+│   └─ Unidade: Dias
+└─ Enviar Email (Último Lembrete)
+```
+
+**Exemplo 3: Dar Tempo para Correção**
+```
+Cenário: Após rejeição, dar tempo antes de cancelar
+├─ Condicional (Documento Aprovado?)
+├─ Se NÃO:
+│   ├─ Enviar Email (Solicitar Correção)
+│   ├─ Delay
+│   │   ├─ Nome: "Prazo para Correção"
+│   │   ├─ Tempo: 3
+│   │   └─ Unidade: Dias
+│   └─ Alterar Status (Cancelado por Falta de Correção)
+└─ Se SIM: Continuar processo...
+```
+
+**Exemplo 4: Aguardar Horário Comercial**
+```
+Cenário: Processar apenas em horário comercial
+├─ Script (Verificar se é fim de semana ou noite)
+├─ Se fora do horário:
+│   ├─ Delay
+│   │   ├─ Nome: "Aguardar Horário Comercial"
+│   │   ├─ Tempo: 12
+│   │   └─ Unidade: Horas
+│   └─ Continuar processamento
+```
+
+#### Casos de Uso Comuns
+
+1. **Aguardar Processamento Assíncrono**: Dar tempo para sistemas externos processarem
+2. **Lembretes Escalonados**: Criar sequência de notificações com intervalos
+3. **Cooling Period**: Período de espera obrigatório em processos legais
+4. **Rate Limiting**: Evitar sobrecarga de APIs externas
+5. **Horário Comercial**: Aguardar até horário apropriado para continuar
+
+#### Considerações Importantes
+
+- **Workflow Fica Pausado**: Durante o delay, o workflow não progride
+- **Não Bloqueia Sistema**: Outros workflows continuam normalmente
+- **Precisão**: O delay é preciso, mas pode ter pequena variação dependendo da carga do sistema
+- **Máximo Recomendado**: Azure Service Bus suporta delays de até 30 dias
+- **Visibilidade**: Configure como visível para usuários verem o tempo de espera
+
+#### Diferença com Interaction
+
+- **Delay**: Espera tempo fixo, não requer ação humana
+- **Interaction**: Espera ação humana (resposta de formulário), pode ter SLA
+
+#### Integração com Sistema
+- **Repositórios**: `ActivityRepository`
+- **Serviços**: Azure Service Bus (scheduled messages)
+- **Utilitários**: `sendNextQueue` (com parâmetro delay)
+
+#### Código de Referência
+- Backend: `Backend/src/functions/queues/Delay.ts`
+- Modelo: `Backend/src/models/client/WorkflowDraft.ts` (IDelay interface)
+
+---
+
+### 9. SwapWorkflow (Trocar Workflow)
 
 **Nome no Frontend**: **Trocar fluxo**  
 **Categoria**: Flow  
@@ -993,7 +1131,7 @@ Cenário: Processo padrão
 
 ---
 
-### 9. NewTicket (Criar Novo Ticket)
+### 10. NewTicket (Criar Novo Ticket)
 
 **Nome no Frontend**: **Criar Novo ticket**  
 **Categoria**: Automation  
@@ -1135,7 +1273,7 @@ Activity.find({ parent_id: activity._id })
 
 ---
 
-### 10. Clicksign (Assinatura Digital)
+### 11. Clicksign (Assinatura Digital)
 
 **Nome no Frontend**: **Assinatura Clicksign**  
 **Categoria**: Integration  
